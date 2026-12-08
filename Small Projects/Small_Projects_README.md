@@ -1,0 +1,1 @@
+This folder contains a bunch of rudimentary projects to demonstrate my understanding of basic concepts in all walks of science. From computers science to physics, these projects are utterly simple, and wholly unimpressive :) 
